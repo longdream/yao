@@ -1,4 +1,4 @@
-export type Provider = 'ollama' | 'openai'
+export type Provider = 'openai'
 
 export type ModelConfig = {
   name: string

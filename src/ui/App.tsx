@@ -172,23 +172,6 @@ export const App: React.FC = () => {
       configProvider: config.provider 
     })
     
-    // 只对ollama provider的模型进行本地存在检查
-    if (modelProvider === 'ollama') {
-      try {
-        await log('INFO', 'model_check_start', { model: currentModel, baseUrl: modelBaseUrl })
-        const checkConfig = { ...config, baseUrl: modelBaseUrl, provider: modelProvider }
-        const exists = await invoke<boolean>('check_model_exists', { config: checkConfig, model: currentModel })
-        await log('INFO', 'model_check_result', { model: currentModel, exists })
-        if (!exists) {
-          await log('INFO', 'model_download_required', { model: currentModel, reason: 'model not found locally' })
-          setPullingModel(currentModel)
-          return
-        }
-      } catch (error) {
-        await log('ERROR', 'model_check_failed', { model: currentModel, error: String(error) })
-        // Continue with chat attempt even if check fails
-      }
-    }
     // streaming assistant
     const assistant: Message = { role: 'assistant', content: '' }
     setMessages(prev => [...prev, assistant])
@@ -346,8 +329,8 @@ export const App: React.FC = () => {
         }`}
       >
         <div className="space-y-3">
-          <button className="w-full h-11 rounded-ollama bg-gray-100 text-gray-800 text-left px-3" onClick={() => { setView('starter'); setMessages([]); setCurrentCid(''); setDrawerOpen(false) }}>{t('chat.new_chat')}</button>
-          <button className="w-full h-11 rounded-ollama bg-gray-100 text-gray-800 text-left px-3" onClick={() => { setShowSettings(true); setDrawerOpen(false) }}>{t('chat.settings')}</button>
+          <button className="w-full h-11 rounded-lg bg-gray-100 text-gray-800 text-left px-3" onClick={() => { setView('starter'); setMessages([]); setCurrentCid(''); setDrawerOpen(false) }}>{t('chat.new_chat')}</button>
+          <button className="w-full h-11 rounded-lg bg-gray-100 text-gray-800 text-left px-3" onClick={() => { setShowSettings(true); setDrawerOpen(false) }}>{t('chat.settings')}</button>
         </div>
         <div className="pt-4 text-xs text-gray-500">{t('chat.this_week')}</div>
         <div className="flex-1 overflow-y-auto space-y-3 pt-2">

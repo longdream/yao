@@ -20,7 +20,7 @@ export class ErrorBoundary extends React.Component<React.PropsWithChildren, Stat
         <div className="h-screen w-screen bg-white text-gray-900 p-6">
           <div className="max-w-2xl mx-auto">
             <div className="text-lg font-medium mb-2">Something went wrong</div>
-            <pre className="bg-gray-100 p-3 rounded-ollama overflow-auto text-sm whitespace-pre-wrap">
+            <pre className="bg-gray-100 p-3 rounded-lg overflow-auto text-sm whitespace-pre-wrap">
               {this.state.message}\n\n{this.state.stack}
             </pre>
           </div>

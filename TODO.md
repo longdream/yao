@@ -1,7 +1,7 @@
 # TODO
 
 - [ ] Windows 上执行 `start.bat` 验证开发环境启动（首次会自动安装依赖并拉起 Tauri dev）
-- [ ] 在设置中切换 Provider，分别验证 Ollama `/api/tags` 与 OpenAI `/v1/models` 获取模型列表
+- [x] 移除 Ollama 相关功能，只保留 OpenAI API 支持
 - [ ] 进行一次对话，确认流式打字机与 2px 灰色光标显示正常
 - [ ] 执行 `build.bat` 生成安装包，检查 `dist/` 是否出现 `.exe`（Windows）
 - [ ] 可选：后续将流式改为事件推送（Tauri 事件）以更顺滑

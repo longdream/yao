@@ -76,7 +76,7 @@ export function Dropdown(props: {
 
       {open && panelPos && createPortal(
         <div
-          className={`fixed z-[60] ${panelPos.dir === 'up' ? 'origin-bottom' : 'origin-top'} ${open ? 'opacity-100 scale-100' : 'pointer-events-none opacity-0 scale-95'} transition-all duration-200 bg-white border border-gray-200 rounded-ollama shadow-lg p-1`}
+          className={`fixed z-[60] ${panelPos.dir === 'up' ? 'origin-bottom' : 'origin-top'} ${open ? 'opacity-100 scale-100' : 'pointer-events-none opacity-0 scale-95'} transition-all duration-200 bg-white border border-gray-200 rounded-lg shadow-lg p-1`}
           style={{
             top: panelPos.top,
             bottom: panelPos.bottom,
@@ -94,7 +94,7 @@ export function Dropdown(props: {
             options.map(opt => (
               <div
                 key={opt.value}
-                className={`h-9 px-3 rounded-ollama text-sm flex items-center cursor-pointer hover:bg-gray-100 ${
+                className={`h-9 px-3 rounded-lg text-sm flex items-center cursor-pointer hover:bg-gray-100 ${
                   opt.value === value ? 'bg-gray-100' : ''
                 }`}
                 onClick={() => {

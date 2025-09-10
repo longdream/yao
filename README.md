@@ -28,7 +28,7 @@
 - 🌍 **双语支持**：完整的中英文界面切换
 - 🧠 **思考模式**：支持AI推理过程可视化（Think模式）
 - ⚡ **流式输出**：实时显示AI回复，体验流畅
-- 🔧 **多模型支持**：同时支持Ollama本地模型和OpenAI API
+- 🔧 **多模型支持**：支持OpenAI API和兼容的API服务
 - 💾 **会话保存**：自动保存聊天历史，随时回溯
 - 🎨 **现代UI**：简洁美观的聊天界面设计
 
@@ -50,8 +50,8 @@
 #### 方式二：从源码运行
 1. **克隆项目**
    ```bash
-   git clone https://github.com/your-username/TautiOllama.git
-   cd TautiOllama
+   git clone https://github.com/your-username/yao.git
+   cd yao
    ```
 
 2. **安装依赖**
@@ -72,7 +72,7 @@
 ### 🔧 功能特性
 
 #### 🤖 AI模型支持
-- **Ollama本地模型**：支持本地部署的开源大语言模型
+- **OpenAI兼容API**：支持OpenAI及兼容的API服务
 - **OpenAI API**：支持GPT系列模型
 - **多模型配置**：可同时配置多个不同的模型和API端点
 
@@ -160,7 +160,6 @@
 - [Tauri](https://tauri.app/) - 跨平台应用开发框架
 - [React](https://reactjs.org/) - 用户界面库
 - [Tailwind CSS](https://tailwindcss.com/) - CSS框架
-- [Ollama](https://ollama.ai/) - 本地AI模型运行时
 
 ---
 
@@ -175,7 +174,7 @@
 - 🌍 **Bilingual Support**: Complete Chinese/English interface switching
 - 🧠 **Think Mode**: AI reasoning process visualization support
 - ⚡ **Streaming Output**: Real-time AI response display with smooth experience
-- 🔧 **Multi-Model Support**: Support both local Ollama models and OpenAI API
+- 🔧 **Multi-Model Support**: Support OpenAI API and compatible API services
 - 💾 **Session Saving**: Automatic chat history saving with conversation backtracking
 - 🎨 **Modern UI**: Clean and elegant chat interface design
 
@@ -197,8 +196,8 @@
 #### Method 2: Run from Source
 1. **Clone Repository**
    ```bash
-   git clone https://github.com/your-username/TautiOllama.git
-   cd TautiOllama
+   git clone https://github.com/your-username/yao.git
+   cd yao
    ```
 
 2. **Install Dependencies**
@@ -219,7 +218,7 @@
 ### 🔧 Feature Highlights
 
 #### 🤖 AI Model Support
-- **Local Ollama Models**: Support for locally deployed open-source LLMs
+- **OpenAI Compatible API**: Support for OpenAI and compatible API services
 - **OpenAI API**: Support for GPT series models
 - **Multi-Model Configuration**: Configure multiple different models and API endpoints simultaneously
 
@@ -307,7 +306,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Tauri](https://tauri.app/) - Cross-platform application development framework
 - [React](https://reactjs.org/) - User interface library
 - [Tailwind CSS](https://tailwindcss.com/) - CSS framework
-- [Ollama](https://ollama.ai/) - Local AI model runtime
 
 ---
 

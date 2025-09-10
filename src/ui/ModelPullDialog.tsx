@@ -119,7 +119,7 @@ export const ModelPullDialog: React.FC<{ baseUrl: string; model: string; onClose
 
   return (
     <div className="fixed inset-0 bg-black/20 z-50 flex items-end justify-center p-6">
-      <div className="w-full max-w-[680px] bg-white rounded-ollama border border-gray-200 shadow-xl overflow-hidden">
+      <div className="w-full max-w-[680px] bg-white rounded-lg border border-gray-200 shadow-xl overflow-hidden">
         <div className="p-6 space-y-4">
           <div className="flex items-center justify-between">
             <div className="text-lg font-medium text-gray-800">正在下载模型 {model}</div>

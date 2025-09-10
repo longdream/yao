@@ -111,19 +111,19 @@ export const SettingsDrawer: React.FC<{ close: () => void }> = ({ close }) => {
           </button>
         </div>
         <button 
-          className={`w-full h-10 rounded-ollama text-left px-3 ${tab==='models'?'bg-gray-900 text-white':'bg-white text-gray-800 border border-gray-200'}`} 
+          className={`w-full h-10 rounded-lg text-left px-3 ${tab==='models'?'bg-gray-900 text-white':'bg-white text-gray-800 border border-gray-200'}`} 
           onClick={() => setTab('models')}
         >
           {t('settings.models')}
         </button>
         <button 
-          className={`w-full h-10 rounded-ollama text-left px-3 ${tab==='chat'?'bg-gray-900 text-white':'bg-white text-gray-800 border border-gray-200'}`} 
+          className={`w-full h-10 rounded-lg text-left px-3 ${tab==='chat'?'bg-gray-900 text-white':'bg-white text-gray-800 border border-gray-200'}`} 
           onClick={() => setTab('chat')}
         >
           {t('settings.chat')}
         </button>
         <button 
-          className={`w-full h-10 rounded-ollama text-left px-3 ${tab==='mcp'?'bg-gray-900 text-white':'bg-white text-gray-800 border border-gray-200'}`} 
+          className={`w-full h-10 rounded-lg text-left px-3 ${tab==='mcp'?'bg-gray-900 text-white':'bg-white text-gray-800 border border-gray-200'}`} 
           onClick={() => setTab('mcp')}
         >
           {t('settings.mcp')}
@@ -145,33 +145,16 @@ export const SettingsDrawer: React.FC<{ close: () => void }> = ({ close }) => {
                 <div className="text-sm text-gray-600">{t('settings.default_provider')}</div>
                 <Dropdown 
                   value={local.provider} 
-                  options={[{label:'ollama',value:'ollama'},{label:'openai',value:'openai'}]} 
+                  options={[{label:'openai',value:'openai'}]} 
                   onChange={(v) => setLocal({...local, provider: v as any})} 
                 />
               </div>
               
-              <div className="space-y-2">
-                <div className="text-sm text-gray-600">{t('settings.default_base_url')}</div>
-                <input 
-                  className="input w-full" 
-                  value={local.baseUrl} 
-                  onChange={(e) => setLocal({...local, baseUrl: e.target.value})} 
-                />
-              </div>
-              
-              <div className="space-y-2">
-                <div className="text-sm text-gray-600">{t('settings.default_model')}</div>
-                <input 
-                  className="input w-full" 
-                  value={local.model || ''} 
-                  onChange={(e) => setLocal({...local, model: e.target.value})} 
-                />
-              </div>
               
               <div className="pt-2 text-sm text-gray-800">{t('settings.model_list')}</div>
               <div className="space-y-3">
                 {modelList.map((m, idx) => (
-                  <div key={idx} className="border border-gray-200 rounded-ollama p-3 grid grid-cols-1 md:grid-cols-2 gap-2">
+                  <div key={idx} className="border border-gray-200 rounded-lg p-3 grid grid-cols-1 md:grid-cols-2 gap-2">
                     <div className="space-y-1">
                       <div className="text-xs text-gray-500">{t('settings.name')}</div>
                       <input 
@@ -188,7 +171,7 @@ export const SettingsDrawer: React.FC<{ close: () => void }> = ({ close }) => {
                       <div className="text-xs text-gray-500">Provider</div>
                       <Dropdown 
                         value={m.provider} 
-                        options={[{label:'ollama',value:'ollama'},{label:'openai',value:'openai'}]} 
+                        options={[{label:'openai',value:'openai'}]} 
                         onChange={(v) => {
                           const next = [...modelList]
                           next[idx] = {...m, provider: v as any}
@@ -242,7 +225,7 @@ export const SettingsDrawer: React.FC<{ close: () => void }> = ({ close }) => {
                   className="btn h-10 px-3" 
                   onClick={() => setModelList([
                     ...(modelList || []), 
-                    { name: 'qwen3:0.6b', provider: 'ollama', baseUrl: 'http://localhost:11434' }
+                    { name: 'gpt-3.5-turbo', provider: 'openai', baseUrl: 'https://api.openai.com/v1' }
                   ])}
                 >
                   {t('settings.add_model')}
@@ -301,7 +284,7 @@ export const SettingsDrawer: React.FC<{ close: () => void }> = ({ close }) => {
           {tab === 'mcp' && (
             <div className="space-y-6 max-w-[760px]">
               {/* MCP全局设置 */}
-              <div className="border border-gray-200 rounded-ollama p-4 space-y-4">
+              <div className="border border-gray-200 rounded-lg p-4 space-y-4">
                 <div className="text-sm font-medium text-gray-700">{t('settings.mcp_global_settings')}</div>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -333,7 +316,7 @@ export const SettingsDrawer: React.FC<{ close: () => void }> = ({ close }) => {
               <div className="text-sm text-gray-600">{t('settings.mcp_servers')}</div>
               <div className="space-y-3">
                 {mcpList.map((mcp, idx) => (
-                  <div key={idx} className="border border-gray-200 rounded-ollama p-4 space-y-3">
+                  <div key={idx} className="border border-gray-200 rounded-lg p-4 space-y-3">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
                         <input 

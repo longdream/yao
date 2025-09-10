@@ -12,14 +12,7 @@ module.exports = {
         white: '#ffffff'
       },
       borderRadius: {
-        'ollama': '6px',
       },
-      transitionTimingFunction: {
-        'ollama': 'ease-in-out'
-      },
-      transitionDuration: {
-        'ollama': '150ms'
-      }
     },
   },
   plugins: [],

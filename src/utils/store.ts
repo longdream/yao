@@ -8,7 +8,6 @@ export type AppConfig = {
   baseUrl: string
   apiKey?: string
   model?: string
-  ollamaPath?: string
   models?: ModelConfig[]
   // chat options
   streamingEnabled?: boolean
@@ -32,12 +31,11 @@ type StoreState = {
 
 export const useStore = create<StoreState>((set, get) => ({
   config: {
-    provider: 'ollama',
-    baseUrl: 'http://localhost:11434',
+    provider: 'openai',
+    baseUrl: 'https://api.openai.com/v1',
     apiKey: '',
-    model: 'gpt-oss:20b',
-    ollamaPath: '',
-    models: [ { name: 'qwen3:0.6b', provider: 'ollama', baseUrl: 'http://localhost:11434' } ],
+    model: 'gpt-3.5-turbo',
+    models: [ { name: 'gpt-3.5-turbo', provider: 'openai', baseUrl: 'https://api.openai.com/v1' } ],
     streamingEnabled: true,
     defaultThink: true,
     maxContextMessages: 20,
@@ -93,12 +91,11 @@ export async function bootstrapConfig() {
     } catch {}
     if (value) {
       const hydrated: AppConfig = {
-        provider: value.provider || 'ollama',
-        baseUrl: value.baseUrl || 'http://localhost:11434',
+        provider: value.provider || 'openai',
+        baseUrl: value.baseUrl || 'https://api.openai.com/v1',
         apiKey: value.apiKey || '',
-        model: value.model && value.model.length > 0 ? value.model : 'gpt-oss:20b',
-        ollamaPath: value.ollamaPath || '',
-        models: value.models && value.models.length ? value.models : [ { name: 'qwen3:0.6b', provider: 'ollama', baseUrl: 'http://localhost:11434' } ],
+        model: value.model && value.model.length > 0 ? value.model : 'gpt-3.5-turbo',
+        models: value.models && value.models.length ? value.models : [ { name: 'gpt-3.5-turbo', provider: 'openai', baseUrl: 'https://api.openai.com/v1' } ],
         streamingEnabled: value.streamingEnabled ?? true,
         defaultThink: value.defaultThink ?? true,
         maxContextMessages: value.maxContextMessages ?? 20,
