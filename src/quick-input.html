@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/images/icon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yao Quick Input</title>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: transparent !important;
+        overflow: hidden;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      body {
+        -webkit-app-region: drag;
+      }
+      #root {
+        -webkit-app-region: no-drag;
+        background: transparent !important;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      input, button {
+        -webkit-app-region: no-drag;
+      }
+      /* 旋转动画 */
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/quick-input.tsx"></script>
+  </body>
+</html>

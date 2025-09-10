@@ -15,7 +15,9 @@
     "fs:scope-appconfig",
     "fs:scope-appdata",
     "fs:scope-applocaldata",
-    "fs:scope-applog"
+    "fs:scope-applog",
+    "global-shortcut:allow-register",
+    "global-shortcut:allow-unregister"
   ],
   "scope": {
     "shell": {

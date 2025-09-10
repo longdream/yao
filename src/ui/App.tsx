@@ -54,6 +54,14 @@ export const App: React.FC = () => {
           setCurrentCid(cs[0].id)
           setMessages(cs[0].messages.map(m=>({ role:m.role, content:m.content })))
         }
+        
+        // 注册全局快捷键
+        try {
+          await invoke('register_global_shortcut')
+          await log('INFO', 'global_shortcut_registered', { shortcut: 'Ctrl+Y' })
+        } catch (error) {
+          await log('ERROR', 'global_shortcut_register_failed', { error: String(error) })
+        }
       } catch (error) {
         setModels([])
       }

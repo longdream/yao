@@ -1,0 +1,19 @@
+{
+  "$schema": "../gen/schemas/capabilities.json",
+  "identifier": "quick-input-capability",
+  "description": "Quick input window capabilities",
+  "windows": ["quick-input"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-show",
+    "core:window:allow-hide",
+    "core:window:allow-set-focus",
+    "core:window:allow-set-position",
+    "core:window:allow-center",
+    "fs:allow-read-text-file",
+    "fs:scope-appconfig",
+    "fs:scope-appdata",
+    "fs:scope-applocaldata",
+    "fs:scope-applog"
+  ]
+}

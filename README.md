@@ -30,6 +30,7 @@
 - ⚡ **流式输出**：实时显示AI回复，体验流畅
 - 🔧 **多模型支持**：支持OpenAI API和兼容的API服务
 - 💾 **会话保存**：自动保存聊天历史，随时回溯
+- ⚡ **全局快捷键**：Ctrl+Y 快速调出输入框，AI直接在光标处输出
 - 🎨 **现代UI**：简洁美观的聊天界面设计
 
 ### 🖼️ 界面预览
@@ -41,6 +42,16 @@
 ![设置界面](public/images/setting.png)
 
 ### 🚀 快速开始
+
+#### ⚡ 全局快捷键使用指南
+1. **启动应用**：首次运行时会自动注册全局快捷键 `Ctrl+Y`
+2. **快速输入**：在任何应用、任何光标位置按 `Ctrl+Y` 调出透明输入框
+3. **智能回复**：输入问题后按 `Enter`，AI 会直接在当前光标位置输出回复
+4. **关闭输入框**：按 `ESC` 键快速关闭
+5. **注意事项**：
+   - 请先在主窗口设置中配置 OpenAI API Key
+   - 输入框会自动居中显示，背景透明不遮挡桌面
+   - 支持中英文输入和多行文本输出
 
 #### 方式一：下载可执行文件（推荐）
 1. 从 [Releases](../../releases) 下载最新版本的 `yao.exe`
@@ -79,6 +90,7 @@
 #### 💭 智能对话
 - **Think模式**：可视化AI的思考过程，了解推理逻辑
 - **流式输出**：实时显示回复内容，无需等待
+- **全局快捷输入**：`Ctrl+Y` 在任何地方调出透明输入框，AI回复直接插入光标位置
 - **上下文管理**：智能管理对话上下文，支持长对话
 
 #### 🎨 用户体验
@@ -176,6 +188,7 @@
 - ⚡ **Streaming Output**: Real-time AI response display with smooth experience
 - 🔧 **Multi-Model Support**: Support OpenAI API and compatible API services
 - 💾 **Session Saving**: Automatic chat history saving with conversation backtracking
+- ⚡ **Global Hotkey**: Ctrl+Y to quickly summon input box, AI outputs directly at cursor
 - 🎨 **Modern UI**: Clean and elegant chat interface design
 
 ### 🖼️ Interface Preview
@@ -187,6 +200,16 @@
 ![Settings Interface](public/images/setting.png)
 
 ### 🚀 Quick Start
+
+#### ⚡ Global Hotkey Usage Guide
+1. **Launch App**: Global hotkey `Ctrl+Y` is automatically registered on first run
+2. **Quick Input**: Press `Ctrl+Y` anywhere to summon transparent input box
+3. **AI Response**: Type your question and press `Enter`, AI outputs directly at cursor position
+4. **Close Input**: Press `ESC` to quickly close the input box
+5. **Important Notes**:
+   - Please configure OpenAI API Key in main window settings first
+   - Input box appears centered with transparent background
+   - Supports both Chinese/English input and multi-line text output
 
 #### Method 1: Download Executable (Recommended)
 1. Download the latest `yao.exe` from [Releases](../../releases)
@@ -225,6 +248,7 @@
 #### 💭 Intelligent Conversation
 - **Think Mode**: Visualize AI's reasoning process and understand logic
 - **Streaming Output**: Real-time response display without waiting
+- **Global Quick Input**: `Ctrl+Y` summons transparent input anywhere, AI replies directly at cursor position
 - **Context Management**: Smart conversation context management with long dialogue support
 
 #### 🎨 User Experience

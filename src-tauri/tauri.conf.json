@@ -17,11 +17,25 @@
         "height": 720,
         "resizable": true,
         "decorations": true
+      },
+      {
+        "title": "Yao Quick Input",
+        "label": "quick-input",
+        "width": 520,
+        "height": 80,
+        "resizable": false,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "center": true,
+        "url": "src/quick-input.html"
       }
     ],
     "security": {
       "csp": null,
-      "capabilities": ["main-capability"]
+      "capabilities": ["main-capability", "quick-input-capability"]
     }
   },
   "bundle": {
